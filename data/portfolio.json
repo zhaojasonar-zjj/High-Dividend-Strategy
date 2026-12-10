@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-07T03:39:26.109Z",
+  "savedAt": "2026-12-10T05:04:55.430Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -585,6 +585,16 @@
         "basis": "11月27日，国务院召开会议，研究持续深化资本市场投融资综合改革工作",
         "emotion": "",
         "expected": "隐忍，买入并持有，慎终如始",
+        "actual": "",
+        "review": ""
+      },
+      {
+        "date": "",
+        "stock": "",
+        "action": "",
+        "basis": "",
+        "emotion": "",
+        "expected": "",
         "actual": "",
         "review": ""
       }
