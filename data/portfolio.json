@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-10T05:18:38.079Z",
+  "savedAt": "2026-12-10T05:19:47.005Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -612,7 +612,7 @@
       "9": 2,
       "10": 2
     },
-    "questPeriod": "2026年8月下半月",
+    "questPeriod": "2026年12月10日",
     "history": [
       {
         "period": "2026Q2",
