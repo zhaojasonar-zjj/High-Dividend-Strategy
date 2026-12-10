@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-10T05:04:55.430Z",
+  "savedAt": "2026-12-10T05:06:00.323Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -592,7 +592,7 @@
         "date": "",
         "stock": "",
         "action": "",
-        "basis": "",
+        "basis": "12月7日，政治局会议",
         "emotion": "",
         "expected": "",
         "actual": "",
