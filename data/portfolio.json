@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-10T05:07:21.744Z",
+  "savedAt": "2026-12-10T05:07:27.495Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -590,7 +590,7 @@
       },
       {
         "date": "",
-        "stock": "",
+        "stock": "政策",
         "action": "",
         "basis": "12月7日，政治局会议，扩大内需战略，排首位",
         "emotion": "",
