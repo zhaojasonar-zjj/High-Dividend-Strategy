@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-11T02:22:19.032Z",
+  "savedAt": "2026-12-11T02:22:25.823Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -600,7 +600,7 @@
       },
       {
         "date": "2026-12-11",
-        "stock": "",
+        "stock": "周大生",
         "action": "",
         "basis": "",
         "emotion": "",
