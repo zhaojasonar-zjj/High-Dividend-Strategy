@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-10T05:22:52.564Z",
+  "savedAt": "2026-12-11T02:22:06.830Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -595,6 +595,16 @@
         "basis": "12月7日，政治局会议，扩大内需战略，排首位",
         "emotion": "1",
         "expected": "怕失去VS怕踏空，抓住一次机会足矣，延迟卖出，满1年分批减",
+        "actual": "",
+        "review": ""
+      },
+      {
+        "date": "",
+        "stock": "",
+        "action": "",
+        "basis": "",
+        "emotion": "",
+        "expected": "",
         "actual": "",
         "review": ""
       }
