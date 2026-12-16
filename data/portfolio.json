@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-15T02:15:03.967Z",
+  "savedAt": "2026-12-16T15:50:24.674Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -606,6 +606,16 @@
         "emotion": "1",
         "expected": "冲高回调，正常，平和对待，卖出后暂时没有更合适的标的，留现金，降换手率",
         "actual": "12月15日，卖出周大生约3%仓位13.54-13.64",
+        "review": ""
+      },
+      {
+        "date": "",
+        "stock": "",
+        "action": "",
+        "basis": "",
+        "emotion": "",
+        "expected": "",
+        "actual": "",
         "review": ""
       }
     ],
