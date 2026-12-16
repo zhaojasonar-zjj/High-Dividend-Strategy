@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-16T15:51:39.405Z",
+  "savedAt": "2026-12-16T15:52:17.053Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -611,7 +611,7 @@
       {
         "date": "2026-12-16",
         "stock": "周大生",
-        "action": "",
+        "action": "1）持股未满1年，禁止卖出！",
         "basis": "未来路线图，长期DRIP，不瞎折腾，降换手率",
         "emotion": "",
         "expected": "",
