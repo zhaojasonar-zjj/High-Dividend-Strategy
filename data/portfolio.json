@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-16T16:04:23.207Z",
+  "savedAt": "2026-12-16T16:06:07.898Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -681,6 +681,15 @@
       },
       {
         "period": "2026年12月10日",
+        "discipline": 5,
+        "emotion": 3.67,
+        "bias": 4,
+        "consistency": 4,
+        "total": 4.24,
+        "status": "✅ 正常"
+      },
+      {
+        "period": "2026年12月16日",
         "discipline": 5,
         "emotion": 3.67,
         "bias": 4,
