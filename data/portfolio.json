@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-18T14:17:10.107Z",
+  "savedAt": "2026-12-18T14:17:18.195Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -294,7 +294,7 @@
       "capex_ttm": "0.85",
       "ocf_ttm": "4.8",
       "dynamic_div": "维持高派息率，利润降分红降",
-      "position": "65%",
+      "position": "45%",
       "report_date": "2026Q3",
       "liability": "17.7"
     },
