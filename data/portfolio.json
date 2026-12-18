@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-18T14:14:52.902Z",
+  "savedAt": "2026-12-18T14:17:10.107Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -270,7 +270,7 @@
     "600908": {
       "static_div": "0.24",
       "dynamic_div": "稳略升",
-      "position": "2%"
+      "position": "22%"
     },
     "601318": {
       "dynamic_div": "稳并略增",
