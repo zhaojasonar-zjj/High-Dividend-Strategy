@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-18T14:18:22.666Z",
+  "savedAt": "2026-12-19T03:35:44.442Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -617,6 +617,16 @@
         "basis": "未来路线图，长期DRIP，不瞎折腾，降换手率，持股满1年即拥有一份10%免税的权力（变相提高了股息率）",
         "emotion": "1",
         "expected": "严禁盘中，临时改变交易决策，如果股价下跌，则为2027年储备“潜力”",
+        "actual": "",
+        "review": ""
+      },
+      {
+        "date": "",
+        "stock": "",
+        "action": "",
+        "basis": "",
+        "emotion": "",
+        "expected": "",
         "actual": "",
         "review": ""
       }
