@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-19T03:37:53.600Z",
+  "savedAt": "2026-12-19T03:38:14.821Z",
   "main": {
     "zhoudasheng": {
       "nextCheck": "三季报数据",
@@ -624,7 +624,7 @@
         "date": "2026-12-19",
         "stock": "五粮液",
         "action": "",
-        "basis": "",
+        "basis": "2027年1月分红100亿元，2027年",
         "emotion": "",
         "expected": "",
         "actual": "",
